@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ELI HUSS HUSS HUSS DISC - Form Input Fix */
+input,
+textarea,
+select {
+    color: #FFFFFF !important;
+    background-color: #080D1C !important;
+    caret-color: #75AAFF !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #9CA3AF !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #3478ED !important;
+    outline-color: #3478ED !important;
+}
+
